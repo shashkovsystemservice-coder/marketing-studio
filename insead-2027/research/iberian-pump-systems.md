@@ -1,5 +1,5 @@
 # Iberian Pump Systems — competitive business research
-Version 0.1 · Synthetic demonstration · Spain · planning horizon 2027
+Version 0.2 · Synthetic demonstration · Spain · planning horizon 2027
 All company-specific observations below are fictional scenario inputs, not independently researched facts. No external URLs, actual customer names or reliability ratings are asserted.
 
 ## Research passport
@@ -55,3 +55,43 @@ Market size, growth, named competitors, comparable offers, buyer acceptance, act
 Supplier identities, critical components, alternative sourcing and logistics constraints unknown.
 ## Appendices I–J — methodology and presentation
 Prepared synthetic case aligned to the seven substantive sections of competitive business research template v10.0. Not a Research Harness execution, not a certified report. Currency EUR; annual revenue and gross profit distinguished from unit price and cash flow. No invented external citations.
+
+## Appendix L — expanded fictional operating records (scenario revision 0.2)
+These records are newly authored scenario assumptions, not discoveries. They supersede the earlier statements of unavailability only within the fictional model; external validation remains absent.
+
+### Product portfolio and baseline economics
+| Product family | Application | Annual units | Average realized EUR/unit | Revenue EUR | Gross margin | Gross profit EUR |
+|---|---|---:|---:|---:|---:|---:|
+| IPS-C compact assemblies | Machine cooling and circulation | 500 | 1200 | 600000 | 25% | 150000 |
+| IPS-P process assemblies | Industrial fluid transfer | 400 | 2500 | 1000000 | 32% | 320000 |
+| IPS-E engineered assemblies | Application-specific integration | 100 | 4000 | 400000 | 32.5% | 130000 |
+| Total | | 1000 | | 2000000 | 30% | 600000 |
+Source SIM-E09: authored synthetic sales ledger. Realized averages are not list prices or comparable RFQs. Technical pressure, flow and certification limits remain unspecified.
+
+### Customer and channel structure
+| Group | Active accounts | Revenue EUR | Route |
+|---|---:|---:|---|
+| Machinery OEM — cooling | 8 | 640000 | Direct |
+| Machinery OEM — process | 7 | 700000 | Direct |
+| Machinery OEM — engineered | 5 | 460000 | Direct |
+| Commodity distributors | 4 | 200000 | Indirect |
+Total 20 OEM accounts plus 4 distributors; EUR 2m revenue. SIM-E10 synthetic CRM. No claim about real organizations.
+Illustrative account records: OEM-01 cooling equipment builder EUR 110k; OEM-02 process machinery builder EUR 140k; OEM-03 engineered equipment builder EUR 120k. These are included in group totals, not additional revenue. Projects: OEM-01 cooling module integration; OEM-02 transfer skid assembly; OEM-03 custom interface qualification. Contract dates and payment evidence unspecified.
+
+### Competitive offer comparison
+| Criterion | IPS | Fictional low-price supplier | Fictional approved incumbent |
+|---|---|---|---|
+| Comparable process assembly quote | EUR 2500 | EUR 2100 | EUR 2700 |
+| Application engineering | Available | Not established | Available |
+| Qualification documentation | Incomplete standard pack | Unknown | Accepted in existing relationship (scenario) |
+| Delivery lead time | 6 weeks | 8 weeks | 5 weeks |
+SIM-E11 fictional comparable RFQ exercise; same assumed configuration, excludes tax and freight. No measured reliability superiority or actual buyer preference. The EUR 2500 quote is illustrative, not proof of realized average.
+### Commercial operations
+Direct route: application inquiry → engineering fit → qualification pack → buyer quality review → quotation → purchase order → assembly/test → delivery. Distributor route: stock/availability inquiry → quote → order → dispatch. Existing-account route: review installed applications → identify additional machine platform → confirm compatibility → negotiate expansion. Service: technical troubleshooting and replacement inquiry; SLA and actual performance unknown.
+SIM-E12 authored process scenario. Proposed promotion: technical application notes, OEM engineering outreach and trade-event follow-up; historical campaign metrics unknown.
+### Capacity and procurement
+Baseline 1000 assemblies/year; scenario planning ceiling 1200/year at current mix, not verified engineering capacity. Additional EUR 300k at EUR 2500 average implies 120 units, within illustrative ceiling only if mix, labor and test bottlenecks permit. Critical inputs: pump components, motors, seals and machined interfaces. Supplier identities, lead times and concentration unknown. SIM-E13 synthetic capacity assumption.
+### Decision checks
+S-A incremental EUR 300k at 30% margin requires EUR 210k incremental COGS; S-B EUR 255k; S-C EUR 225k. Gross profit excludes acquisition investment and operating expense. No net-profit ranking established. At unchanged baseline, combined margins are 30%, 28.04%, 29.35% respectively. Qualification pack acceptance, 12 qualified opportunities, conversion, delivery and recognized revenue must be tested separately.
+### Additional evidence register
+SIM-E09 synthetic product ledger; SIM-E10 synthetic account/channel ledger; SIM-E11 fictional RFQ comparison; SIM-E12 authored operating process; SIM-E13 illustrative capacity ceiling. All are scenario inputs, not independent evidence. No Admiralty or WEP rating assigned.
