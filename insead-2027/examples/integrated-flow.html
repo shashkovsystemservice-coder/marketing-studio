@@ -251,9 +251,9 @@ function view(){
  }
  return h;
 }
-function contextPanel(){
+const aiRoles=["Interpret the business question and clarify decision scope.","Select applicable professional methods, identify inputs and explain the route.","Assess evidence sufficiency; request targeted search or deep research when necessary.","Evaluate alternatives against professional criteria and explain trade-offs; owner chooses.","Assess activity coherence, dependencies, feasibility and resource assumptions.","Challenge cost assumptions and assess scenarios; calculations remain deterministic.","Interpret deviations, test possible causes and recommend review; Tool #4 remains under development."];function contextPanel(){
  const d=data(),p=transfer(),a=assumptions();
- return '<h3>Evidence & decision integrity</h3><p>All data here are <strong>synthetic</strong>; no external sources have been retrieved.</p>'+
+ return '<div class="fact"><strong>AI role at this stage · target capability</strong>'+aiRoles[step]+'<br><small>No live AI call in this walkthrough.</small></div><h3>Evidence & decision integrity</h3><p>All data here are <strong>synthetic</strong>; no external sources have been retrieved.</p>'+
  '<div class="fact"><strong>MASTER</strong>Inputs → operation → output → gate → return or advance</div>'+
  '<div class="fact"><strong>Strategy Tool · mandatory gates</strong>Two independent segment axes; whole-strategy alternatives; evidence vs assumptions; explicit non-choices; owner decision.</div>'+
  '<div class="fact"><strong>Annual Plan</strong>Confirmed strategic direction → objectives, selected actions, responsibility, timing, resources, 90-day focus.</div>'+
